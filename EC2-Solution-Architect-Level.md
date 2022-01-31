@@ -20,6 +20,10 @@
 
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/PLACEMENT_GROUP_PARTITION.png)
 
+# Elastic Network Interfaces (ENI)
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/ENI.png)
+
 
 
 
