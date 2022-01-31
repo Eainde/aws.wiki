@@ -9,4 +9,18 @@
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/ELASTIC_IP_1.png)
 
 # Placement Groups
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/PLACEMENT_GROUP.png)
+
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/PLACEMENT_GROUP_CLUSTER.png)
+
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/PLACEMENT_GROUP_SPREAD.png)
+
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/PLACEMENT_GROUP_PARTITION.png)
+
+
+
+
 
