@@ -3,3 +3,8 @@
 
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/PRIVATE_VS_PUBLIC_IP41.png)
 
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/PRIVATE_VS_PUBLIC_IP42.png)
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/ELASTIC_IP.png)
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/ELASTIC_IP_1.png)
+
