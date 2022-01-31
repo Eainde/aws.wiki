@@ -8,3 +8,5 @@
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/ELASTIC_IP.png)
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/ELASTIC_IP_1.png)
 
+# Placement Groups
+
