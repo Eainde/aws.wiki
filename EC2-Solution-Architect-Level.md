@@ -28,6 +28,9 @@ and the reason for doing so we can do very quick and easy network fail over betw
 
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/ENI.png)
 
+For more info on ENI, you can follow the below link.
+https://aws.amazon.com/blogs/aws/new-elastic-network-interfaces-in-the-virtual-private-cloud/
+
 
 
 
