@@ -22,6 +22,10 @@
 
 # Elastic Network Interfaces (ENI)
 
+We can create out new ENI and have total control over it. We can move one ENI to different EC2 instance. Why would you do this?
+If we are running same application on two different EC2 instances and we want to access them using private IPv4 then we can move the ENI over 
+and the reason for doing so we can do very quick and easy network fail over between the two instances by moving an ENI.
+
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/ENI.png)
 
 
