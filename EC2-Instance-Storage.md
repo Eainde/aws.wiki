@@ -1,3 +1,10 @@
-# EBS (Elastic Block Storage)
+# EBS (Elastic Block Store)
 
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EBS.png)
+
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EBS_1.png)
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EBS_2.png)
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EBS_3.png)
