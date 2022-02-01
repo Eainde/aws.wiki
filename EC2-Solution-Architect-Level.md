@@ -29,9 +29,17 @@ and the reason for doing so we can do very quick and easy network fail over betw
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/ENI.png)
 
 For more info on ENI, you can follow the below link.
-https://aws.amazon.com/blogs/aws/new-elastic-network-interfaces-in-the-virtual-private-cloud/
+[ENI](https://aws.amazon.com/blogs/aws/new-elastic-network-interfaces-in-the-virtual-private-cloud/)
+
+# EC2 Hibernate
+Link for more info: [Hibernate](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Hibernate.html)
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/HIBERNATE.png)
 
 
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/HIBERNATE_1.png)
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/HIBERNATE_2.png)
 
 
 
