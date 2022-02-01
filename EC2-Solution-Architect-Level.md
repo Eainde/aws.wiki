@@ -34,6 +34,7 @@ For more info on ENI, you can follow the below link.
 # EC2 Hibernate
 Link for more info: [Hibernate](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Hibernate.html)
 
+'uptime' is the command to check the instance up time 
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/HIBERNATE.png)
 
 
