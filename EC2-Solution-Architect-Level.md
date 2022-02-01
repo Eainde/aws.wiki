@@ -44,4 +44,20 @@ In case if you stop the instance the time will stop there but in case of Hiberna
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/HIBERNATE_2.png)
 
 
+# EC2 Nitro
+Only important point is if you want high speed EBS then go for Nitro
+
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/HIBERNATE_2.png)
+
+# EC2 vCPU
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/vCPU.png)
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/vCPU_1.png)
+
+# Capacity Reservation
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/CAPACITY_RESERVATION.png)
+
 
