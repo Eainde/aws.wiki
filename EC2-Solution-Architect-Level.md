@@ -34,7 +34,8 @@ For more info on ENI, you can follow the below link.
 # EC2 Hibernate
 Link for more info: [Hibernate](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Hibernate.html)
 
-'uptime' is the command to check the instance up time 
+'uptime' is the command to check the instance up time. If you hibernate your instance the uptime will not stop means it will keep adding the time since your instance has started.
+In case if you stop the instance the time will stop there but in case of Hibernate it will not stop.
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/HIBERNATE.png)
 
 
