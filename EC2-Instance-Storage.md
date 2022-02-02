@@ -12,3 +12,10 @@
 # EBS Snapshot
 
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EBS_SNAPSHOT.png)
+
+# AMI (Amazon Machine Image)
+An Amazon Machine Image (AMI) provides the information required to launch an instance. You must specify an AMI when you launch an instance. You can launch multiple instances from a single AMI when you need multiple instances with the same configuration. You can use different AMIs to launch instances when you need instances with different configurations.
+
+[Docs](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html)
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/AMI.png)
