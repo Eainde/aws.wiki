@@ -19,3 +19,6 @@ An Amazon Machine Image (AMI) provides the information required to launch an ins
 [Docs](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html)
 
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/AMI.png)
+
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/AMI_1.png)
