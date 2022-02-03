@@ -22,6 +22,7 @@
 
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EBS_VOLUME_TYPE_4.png)
 
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EBS_MULTI_ATTACH.png)
 
 # EBS Snapshot
 
