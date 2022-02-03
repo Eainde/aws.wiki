@@ -60,3 +60,9 @@ An Amazon Machine Image (AMI) provides the information required to launch an ins
 
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EFS_2.png)
 
+# EBS VS EFS
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EBS_VS_EFS.png)
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EBS_VS_EFS_1.png)
+
