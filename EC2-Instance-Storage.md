@@ -13,6 +13,12 @@
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EBS_VOLUME_TYPE.png)
 
 
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EBS_VOLUME_TYPE_1.png)
+
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EBS_VOLUME_TYPE_2.png)
+
+
 # EBS Snapshot
 
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EBS_SNAPSHOT.png)
