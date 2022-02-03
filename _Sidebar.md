@@ -1,2 +1,0 @@
-Instance Store
-EBS
