@@ -51,3 +51,12 @@ An Amazon Machine Image (AMI) provides the information required to launch an ins
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EBS_ENCRYPTION.png)
 
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EBS_ENCRYPTION_1.png)
+
+# EFS (Elastic File System)
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EFS.png)
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EFS_1.png)
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EFS_2.png)
+
