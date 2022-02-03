@@ -44,3 +44,10 @@ An Amazon Machine Image (AMI) provides the information required to launch an ins
 
 
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/INSTANCE_STORE_1.png)
+
+
+# EBS Encryption
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EBS_ENCRYPTION.png)
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EBS_ENCRYPTION_1.png)
