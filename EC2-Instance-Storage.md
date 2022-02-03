@@ -9,6 +9,10 @@
 
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EBS_3.png)
 
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EBS_VOLUME_TYPE.png)
+
+
 # EBS Snapshot
 
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/EBS_SNAPSHOT.png)
@@ -22,3 +26,10 @@ An Amazon Machine Image (AMI) provides the information required to launch an ins
 
 
 ![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/AMI_1.png)
+
+# Instance Store
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/INSTANCE_STORE.png)
+
+
+![](https://github.com/Eainde/aws/blob/main/ec2/src/main/resources/EBS/INSTANCE_STORE_1.png)
