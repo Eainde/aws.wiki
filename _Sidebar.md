@@ -1,2 +1,2 @@
-* EC2
-** EC2 Solution Architect
+* [EC2]
+** [EC2 Solution Architect]
